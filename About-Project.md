@@ -22,4 +22,4 @@ Accuracy was also improved in the API. Invalid moves no longer return `200 OK` w
 
 The frontend was updated to display only valid positions when a piece is clicked instead of showing its initial movement positions. A visual effect was also added when a `NonExistentValidMoveException` occurs. A PvP and PvE game mode selection was added. The PvE mode currently uses an agent with a random policy.
 
-## RL Environment & Agents - Researching and Implementing (Phase 2: Currently)
+## RL Environment & Agent - Researching and Implementing (Phase 2: Currently)
