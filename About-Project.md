@@ -20,8 +20,6 @@ This phase focused on improving accuracy and optimizing the parts of the system 
 
 Accuracy was also improved in the API. Invalid moves no longer return `200 OK` with an unnecessarily unchanged board. They now return `409 Conflict` with an appropriate error message.
 
-The frontend was updated to display only valid positions when a piece is clicked instead of showing its initial movement positions. A visual effect was also added when a `NonExistentValidMoveException` occurs.
-
-A PvP and PvE game mode selection was added. The PvE mode currently uses an agent with a random policy. The integration between the frontend and backend will remain unchanged in the next phase when the random policy is replaced with the RL agent.
+The frontend was updated to display only valid positions when a piece is clicked instead of showing its initial movement positions. A visual effect was also added when a `NonExistentValidMoveException` occurs. A PvP and PvE game mode selection was added. The PvE mode currently uses an agent with a random policy.
 
 ## RL Environment & Agents - Researching and Implementing (Phase 2: Currently)
